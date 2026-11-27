@@ -16,6 +16,8 @@ import AvatarThree from "../assets/avatar3.svg";
 import "../styles/testimonials.css";
 import Check from "../assets/check.svg";
 import "../styles/pricing.css";
+import Contact from "../components/Contact";
+import Footer from "../components/Footer";
 
 const testimonials = [
     {
@@ -199,6 +201,8 @@ export default function Home() {
                     </div>
                 </section>
             </section>
+            <Contact />
+            <Footer />
         </>
     )
 }
