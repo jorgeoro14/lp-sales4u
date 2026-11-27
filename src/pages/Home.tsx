@@ -9,6 +9,35 @@ import Prospeccao from "../assets/prospeccao.svg";
 import Fechamento from "../assets/fechamento.svg";
 import Variavel from "../assets/variavel.svg";
 import "../styles/solution.css";
+import TestimonialCard from "../components/TestimonialCard";
+import AvatarOne from "../assets/avatar1.svg";
+import AvatarTwo from "../assets/avatar2.svg";
+import AvatarThree from "../assets/avatar3.svg";
+import "../styles/testimonials.css";
+
+const testimonials = [
+    {
+        image: AvatarOne,
+        text: "Passei a focar na entrega enquanto o comercial cuidava das reuniões.",
+        name: "Pessoa A",
+        role: "Exemplo ilustrativo",
+        stars: 5,
+    },
+    {
+        image: AvatarTwo,
+        text: "Agora recebo os leads qualificados e sei em que etapa está cada conversa.",
+        name: "Pessoa B",
+        role: "Exemplo ilustrativo",
+        stars: 4,
+    },
+    {
+        image: AvatarThree,
+        text: "Sem mensalidade fixa, ficou mais simples começar a terceirizar as vendas.",
+        name: "Pessoa C",
+        role: "Exemplo ilustrativo",
+        stars: 5,
+    },
+];
 
 export default function Home() {
     return (
@@ -37,40 +66,65 @@ export default function Home() {
                 </div>
             </section>
             <section className="container" id="solution">
-    <header>
-        <span>
-            <h2>Soluções</h2>
-            <span className="desktop-only">
-                <h2>Sob medida para você</h2>
-            </span>
-        </span>
-        <p>
-            Sua agência é boa de entrega e a <strong>Sales4U</strong> cuida
-            do comercial. Veja como funciona o nosso trabalho.
-        </p>
-    </header>
+                <header>
+                    <span>
+                        <h2>Soluções</h2>
+                        <span className="desktop-only">
+                            <h2>Sob medida para você</h2>
+                        </span>
+                    </span>
+                    <p>
+                        Sua agência é boa de entrega e a <strong>Sales4U</strong> cuida
+                        do comercial. Veja como funciona o nosso trabalho.
+                    </p>
+                </header>
 
-    <section className="even-columns">
-        <Card
-            icon={Prospeccao}
-            iconAlt="ícone de alvo"
-            title="Prospecção"
-            text="Nosso SDR busca, aborda e qualifica possíveis clientes para a sua agência."
-        />
-        <Card
-            icon={Fechamento}
-            iconAlt="ícone de confirmação"
-            title="Fechamento"
-            text="Nosso Closer conduz as reuniões e a negociação com os leads qualificados."
-        />
-        <Card
-            icon={Variavel}
-            iconAlt="ícone de gráfico em alta"
-            title="Só no variável"
-            text="Sem mensalidade fixa: a remuneração é calculada sobre os contratos fechados."
-        />
-    </section>
-</section>
+                <section className="even-columns">
+                    <Card
+                        icon={Prospeccao}
+                        iconAlt="ícone de alvo"
+                        title="Prospecção"
+                        text="Nosso SDR busca, aborda e qualifica possíveis clientes para a sua agência."
+                    />
+                    <Card
+                        icon={Fechamento}
+                        iconAlt="ícone de confirmação"
+                        title="Fechamento"
+                        text="Nosso Closer conduz as reuniões e a negociação com os leads qualificados."
+                    />
+                    <Card
+                        icon={Variavel}
+                        iconAlt="ícone de gráfico em alta"
+                        title="Só no variável"
+                        text="Sem mensalidade fixa: a remuneração é calculada sobre os contratos fechados."
+                    />
+                </section>
+            </section>
+            <section id="testimonials">
+                <header>
+                    <span>
+                        <p className="desktop-only">Experiência do cliente</p>
+                        <h2>Cada cliente importa!</h2>
+                    </span>
+                    <p>
+                        Estamos começando, então os relatos abaixo são exemplos
+                        ilustrativos do atendimento que queremos entregar.
+                    </p>
+                </header>
+
+                <section className="carousel">
+                    <div className="carousel-content">
+                        {testimonials.map((item) => (
+                            <TestimonialCard key={item.name} {...item} />
+                        ))}
+                    </div>
+                    <div className="carousel-content">
+                        {testimonials.map((item) => (
+                            <TestimonialCard key={item.name} {...item} />
+                        ))}
+                    </div>
+                </section>
+            </section>
         </>
     )
 }
