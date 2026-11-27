@@ -1,11 +1,11 @@
 #hero {
-    background: var(--light-gray);
+    background: var(--bg-color);
     border-top: 0.125rem solid #222;
     height: 90vh;
     display: flex;
 }
 
-#hero > img {
+#hero>img {
     position: absolute;
     right: 0;
     height: 60%;
@@ -25,23 +25,23 @@
     gap: 1.75rem;
 }
 
-#hero .content > div {
+#hero .content>div {
     width: fit-content;
     align-self: center;
     margin-bottom: 20%;
 }
 
-@media (width >= 1280px) {
+@media (width >=1280px) {
     #hero {
         background: var(--bg-color);
         border-top: none;
 
-        > span {
+        >span {
             position: absolute;
             top: 0;
         }
 
-        > img {
+        >img {
             top: 0;
             height: 82%;
             padding-left: 55%;
@@ -49,9 +49,10 @@
 
         .content {
             gap: 2.5rem;
+            padding-top: var(--py-base);
         }
 
-        .content > div :first-child {
+        .content>div :first-child {
             width: 10.625rem;
         }
 

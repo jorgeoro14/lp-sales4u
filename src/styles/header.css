@@ -39,7 +39,7 @@
   font-size: var(--fs-lg);
 }
 .header-bg {
-  background: var(--light-gray);
+  background: var(--bg-color);
 }
 
 
