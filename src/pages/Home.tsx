@@ -4,6 +4,11 @@ import HeroRectangleOne from "../assets/images/rectangleOne.png";
 import HeroRectangleTwo from "../assets/images/rectangleTwo.png";
 import "../styles/utility.css";
 import "../styles/hero.css";
+import Card from "../components/Card";
+import Prospeccao from "../assets/prospeccao.svg";
+import Fechamento from "../assets/fechamento.svg";
+import Variavel from "../assets/variavel.svg";
+import "../styles/solution.css";
 
 export default function Home() {
     return (
@@ -31,6 +36,41 @@ export default function Home() {
                     </div>
                 </div>
             </section>
+            <section className="container" id="solution">
+    <header>
+        <span>
+            <h2>Soluções</h2>
+            <span className="desktop-only">
+                <h2>Sob medida para você</h2>
+            </span>
+        </span>
+        <p>
+            Sua agência é boa de entrega e a <strong>Sales4U</strong> cuida
+            do comercial. Veja como funciona o nosso trabalho.
+        </p>
+    </header>
+
+    <section className="even-columns">
+        <Card
+            icon={Prospeccao}
+            iconAlt="ícone de alvo"
+            title="Prospecção"
+            text="Nosso SDR busca, aborda e qualifica possíveis clientes para a sua agência."
+        />
+        <Card
+            icon={Fechamento}
+            iconAlt="ícone de confirmação"
+            title="Fechamento"
+            text="Nosso Closer conduz as reuniões e a negociação com os leads qualificados."
+        />
+        <Card
+            icon={Variavel}
+            iconAlt="ícone de gráfico em alta"
+            title="Só no variável"
+            text="Sem mensalidade fixa: a remuneração é calculada sobre os contratos fechados."
+        />
+    </section>
+</section>
         </>
     )
 }
