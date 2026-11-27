@@ -1,7 +1,10 @@
+import Header from "./Header";
+import "../styles/utility.css";
+
 export default function Home() {
-  return (
-    <main>
-      <h1>Sales4U</h1>
-    </main>
-  )
+    return (
+        <>
+            <Header />
+        </>
+    )
 }
