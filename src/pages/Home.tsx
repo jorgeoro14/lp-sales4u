@@ -14,6 +14,8 @@ import AvatarOne from "../assets/avatar1.svg";
 import AvatarTwo from "../assets/avatar2.svg";
 import AvatarThree from "../assets/avatar3.svg";
 import "../styles/testimonials.css";
+import Check from "../assets/check.svg";
+import "../styles/pricing.css";
 
 const testimonials = [
     {
@@ -125,6 +127,78 @@ export default function Home() {
                     </div>
                 </section>
             </section>
+            <section id="pricing" className="container">
+    <header>
+        <p className="desktop-only">Planos e preços</p>
+        <h2>Nossos planos</h2>
+    </header>
+
+    <section className="even-columns gap-1.5">
+        <div className="pricing-card">
+            <span className="plan">
+                <h3>Diagnóstico</h3>
+                <p>Uma conversa para entender o comercial da sua agência.</p>
+            </span>
+            <h2>Grátis</h2>
+            <Button text="Agendar" secondary />
+            <span className="hr" />
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Entendimento da sua oferta</p>
+            </span>
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Definição do cliente ideal</p>
+            </span>
+        </div>
+
+        <div className="pricing-card premium">
+            <span className="bonus">
+                <p>SEM MENSALIDADE FIXA</p>
+            </span>
+            <span className="plan">
+                <h3>SDR + Closer</h3>
+                <p>Comercial terceirizado, da prospecção ao fechamento.</p>
+            </span>
+            <span className="price">
+                <h2>Variável</h2>
+                <p>por contrato</p>
+            </span>
+            <Button text="Fale conosco" />
+            <span className="hr" />
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Prospecção e qualificação</p>
+            </span>
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Reuniões e negociação</p>
+            </span>
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Remuneração sobre contratos fechados</p>
+            </span>
+        </div>
+
+        <div className="pricing-card">
+            <span className="plan">
+                <h3>Sob medida</h3>
+                <p>Para agências com uma necessidade específica.</p>
+            </span>
+            <h2>Sob consulta</h2>
+            <Button text="Consultar" secondary />
+            <span className="hr" />
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Escopo definido em conjunto</p>
+            </span>
+            <span className="features">
+                <img src={Check} alt="ícone check" width={24} height={24} />
+                <p>Proposta personalizada</p>
+            </span>
+        </div>
+    </section>
+</section>
         </>
     )
 }
